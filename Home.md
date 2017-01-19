@@ -6,7 +6,7 @@
 2. [Componentes](https://github.com/vitor-camargo/Mic-Solar/wiki#componentes)
 3. [Como funciona](https://github.com/vitor-camargo/Mic-Solar/wiki#como-funciona)
 4. [O circuito](https://github.com/vitor-camargo/Mic-Solar/wiki#o-circuito)
-5. [O código](https://github.com/vitor-camargo/Mic-Solar/wiki#o-código)
+5. O código
 
 ##O projeto##
 O Mic-Solar foi criado como um projeto para os integrantes se familiarizarem com o uso de micro controladores e outros dispositivos usados em sistemas eletrônicos. O sistema idealizado é uma plataforma que alinha uma placa solar de acordo com a direção da luz solar e, se possível, regular o fluxo de energia para carregar uma bateria ou rede elétrica. Um display mostraria o status da bateria.
