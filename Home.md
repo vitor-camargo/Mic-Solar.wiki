@@ -2,7 +2,7 @@
 ***
 #Bem vindos ao Wiki do nosso projeto Mic-Solar#
 
-1. [O projeto](https://github.com/vitor-camargo/Mic-Solar/wiki#O-projeto)
+1. [[O projeto|O projeto]]
 2. [Componentes](https://github.com/vitor-camargo/Mic-Solar/wiki#Componentes)
 3. [Como funciona](https://github.com/vitor-camargo/Mic-Solar/wiki#Como-funciona)
 4. [O circuito](https://github.com/vitor-camargo/Mic-Solar/wiki#O-circuito)
