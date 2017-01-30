@@ -14,7 +14,7 @@ O Mic-Solar foi criado como um projeto para os integrantes se familiarizarem com
 ##Componentes##
 * Uma plataforma com uma placa solar, ou algo que sirva para uma demonstração.
 * Um micro controlador. A escolha feita foi o arduino.
-* Dois atuadores: motor, relé etc.
+* Dois atuadores: dois servomotores.
 * Quatro sensores de luminosidade.
 * Quatro transistores Darlington TIP127 e TIP122.
 * Onze resistores de 560 ohm.
@@ -31,9 +31,7 @@ O circuito pode ser dividido em diversas partes para melhor compreensão.
 
 * O controle dos motores.
 
-    Para os motores funcionarem, necessitam de correntes altas, que o arduino não consegue fornecer. Além disso, é necessário controlar a direção e intensidade do giro dos motores. Para isso, utiliza-se uma ponte H para cada motor, construída com transistores e capacitores.
-
-    Utilizando níveis lógicos complementares nas chaves S1 e S2 ou S3 e S4 determinam o sentido de giro dos motores. Quando o nível lógico de S1 é alto, a corrente flui pelo TIP127, um transistor PNP, mas não pelo TIP122, por ser um transistor NPN. Para o motor girar, o nível lógico da chave S2 precisa ser baixo, de forma que a corrente possa passar pelo TIP122, mas não pelo TIP127. Assim, a corrente passa no sentido do polo positivo para o negativo do motor. Invertendo os níveis lógicos das chaves, o sentido também se inverte.
+    Os servomotores são controlados via uma library do arduino. O sinal usado para controle do servomotor é o valor do ângulo de rotação no qual o motor deve permanecer.
 * Os sensores de luminosidade.
 * O ajuste de fluxo para a bateria ou rede.
 * O display.
