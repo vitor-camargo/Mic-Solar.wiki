@@ -33,6 +33,8 @@ O circuito pode ser dividido em diversas partes para melhor compreensão.
 
     Os servomotores são controlados via uma library do arduino. O sinal usado para controle do servomotor é o valor do ângulo de rotação no qual o motor deve permanecer.
 * Os sensores de luminosidade.
+
+    Os sensores usados consistem num resistor variável e um circuito que manda um sinal ao arduino crescente com a intensidade luminosa. O sensor é muito sensível a baixas luminosidades e satura com um nível relativamente baixo de luz, sendo necessário diminuir a quantidade de luz que incide sobre ele para que o ajuste mais preciso sob a luz do sol seja possível.
 * O ajuste de fluxo para a bateria ou rede.
 * O display.
 
