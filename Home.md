@@ -39,6 +39,8 @@ O circuito pode ser dividido em diversas partes para melhor compreensão.
 
 ### 2
 
+[Protótipo intermediário - Icaro](https://youtu.be/TJEUTpab-kw)
+
 ### 3
 
-[Protótipo Icaro (teste final)](https://youtu.be/q-xrUBAfass)
+[Protótipo final - Icaro ](https://youtu.be/q-xrUBAfass)
