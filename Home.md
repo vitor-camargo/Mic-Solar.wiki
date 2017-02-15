@@ -44,7 +44,7 @@ O circuito pode ser dividido em diversas partes para melhor compreensão.
 
 Segue um link para o esquemático do circuito, e do dispositivo como um todo:
 
-[Esquemático](http://www.schematics.com/project/micsolar-47252/)
+[Esquemático](http://www.schematics.com/project/micsolar2-47807/)
 
 ##O código##
 O código funciona a partir de um cálculo da diferença básica entre a leitura dos sensores luminosos. Basicamente, é realizada a média dos sensores na parte superior, inferior, direita e esquerda da placa solar. Um dos servos rotaciona a placa horizontalmente de acordo com a diferença entre a leitura direita e esquerda. O outro servo rotaciona a placa verticalmente de acordo com a diferença entre a leitura superior e inferior. O código se encontra no arquivo MicSolar.ino,segue o link abaixo:
