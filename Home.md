@@ -8,6 +8,7 @@
 4. [O circuito](https://github.com/vitor-camargo/Mic-Solar/wiki#o-circuito)
 5. [O código](https://github.com/vitor-camargo/Mic-Solar/wiki#o-código)
 6. [Protótipos](https://github.com/vitor-camargo/Mic-Solar/wiki#protótipos)
+7. [Conclusão](https://github.com/vitor-camargo/Mic-Solar/wiki#conclusão)
 
 ##O projeto##
 O Mic-Solar foi criado como um projeto para os integrantes se familiarizarem com o uso de micro controladores e outros dispositivos usados em sistemas eletrônicos. O sistema idealizado é uma plataforma que alinha uma placa solar de acordo com a direção da luz solar.
@@ -68,3 +69,13 @@ O suporte fora refeito utilizando peças de polietileno, moldadas a partir de pe
 Houve a instalação de filtros luminosos a base de celulose (permissividade luminosa reduzida por artigos semelhantes ao papel) e, portanto, o dispositivo corretamente determinava uma diferença luminosa a partir do incremento luminoso no ambiente. Além da adição do filtro, fora construído caixas isoladoras de luminosidade lateral, para remover a infiltração de radiação advinda tanto lateralmente quanto da reflexão da própria placa. Isto fora demonstrado no vídeo linkado abaixo:
 
 [Protótipo final - Icaro ](https://youtu.be/q-xrUBAfass)
+
+## Conclusão
+Ao completar o objetivo principal do projeto, surgem várias realizações. O dispositivo criado em questão não possui utilidade em espaços com luminosidade constante, como seria o caso de placas solares instaladas em casas ou em complexos industriais. Contudo, o dispositivo seria ideal para ambientes fechados e compactos com restrições de intensidade luminos ao decorrer do tempo. Tais espaços podem ser entre fachadas de prédios altos, dentro de residências ou laboratórios e demais ambientes similares. 
+
+Alguns problemas se destacaram ao decorrer do projeto:
+* A fiação utilizada era rígida e limitada, restringindo o _**range**_ do movimento da placa solar hipotética
+* Os sensores utilizados não eram lineares e, portanto, não poderiam ser normalizados com uma função tipo _**MAP**_
+* Os sensores também não eram iguais, lendo valores diferentes para a mesma intensidade luminosa
+* Os sensores saturavam com luminosidade ambiente de laboratório, necessitando a instalação de filtros luminosos
+* Os servos eram frágeis e seus encaixes eram facilmente desfeitos
