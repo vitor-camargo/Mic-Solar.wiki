@@ -13,17 +13,23 @@ O Mic-Solar foi criado como um projeto para os integrantes se familiarizarem com
 
 ##Componentes##
 * Uma plataforma com uma placa solar, ou algo que sirva para uma demonstração.
+
 * Um micro controlador. A escolha feita foi o arduino.
-* Dois atuadores: dois servomotores.
-* Quatro sensores de luminosidade.
-
-![Sensor de Luminosidade](https://drive.google.com/file/d/0BxQkCjucTpUicENiSGJDd09ORFU/view?usp=sharing)
-
-![Servomotor](https://drive.google.com/file/d/0BxQkCjucTpUieVZMbHBpck8zVkU/view?usp=sharing)
 
 ![Placa Arduino](https://drive.google.com/file/d/0BxQkCjucTpUibFYweEdVbUJiNDQ/view?usp=sharing)
 
 ![Placa suporte para pinos dos atuadores e sensores](https://drive.google.com/file/d/0BxQkCjucTpUicENiSGJDd09ORFU/view?usp=sharing)
+
+* Dois atuadores: dois servomotores.
+
+![Servomotor](https://drive.google.com/file/d/0BxQkCjucTpUieVZMbHBpck8zVkU/view?usp=sharing)
+
+* Quatro sensores de luminosidade.
+
+![Sensor de Luminosidade](https://drive.google.com/file/d/0BxQkCjucTpUicENiSGJDd09ORFU/view?usp=sharing)
+
+
+
 
 
 
