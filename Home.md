@@ -41,4 +41,4 @@ O circuito pode ser dividido em diversas partes para melhor compreensão.
 
 ### 3
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/q-xrUBAfass" frameborder="0" allowfullscreen></iframe>
+[Protótipo Icaro (teste final)](https://youtu.be/q-xrUBAfass)
