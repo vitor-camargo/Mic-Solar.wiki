@@ -79,3 +79,5 @@ Alguns problemas se destacaram ao decorrer do projeto:
 * Os sensores também não eram iguais, lendo valores diferentes para a mesma intensidade luminosa
 * Os sensores saturavam com luminosidade ambiente de laboratório, necessitando a instalação de filtros luminosos
 * Os servos eram frágeis e seus encaixes eram facilmente desfeitos
+
+Apesar das dificuldades encontradas, que podem facilmente ser contornadas com a utilização de componentes próprios para esta finalidade, o projeto fora concluído com êxito. 
