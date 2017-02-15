@@ -43,23 +43,23 @@ O circuito pode ser dividido em diversas partes para melhor compreensão.
     Os sensores usados consistem num resistor variável e um circuito que manda um sinal ao arduino crescente com a intensidade luminosa. O sensor é muito sensível a baixas luminosidades e satura com um nível relativamente baixo de luz, sendo necessário diminuir a quantidade de luz que incide sobre ele para que o ajuste mais preciso sob a luz do sol seja possível. Além disso, a leitura não cresce linearmente com a intensidade. Cada sensor utilizado retornou leituras diferentes sob a mesma luminosidade. Utilizou-se a intensidade de luz do laboratório como referência para ajustar a leitura dos sensores, de forma que as leituras fossem as mais similares possíveis. Devido à não linearidade das leituras com a intensidade, porém, o ajuste não é ideal.
 
 ##O código##
-O código funciona a partir de um cálculo da diferença básica entre a leitura dos sensores luminosos. Basicamente, é realizada a média dos sensores na parte superior, inferior, direita e esquerda da placa solar. Um dos servos rotaciona a placa horizontalmente de acordo com a diferença entre a leitura direita e esquerda. O outro servo rotaciona a placa verticalmente de acordo com a diferença entre a leitura superior e inferior. A inteiridade do código se encontra no arquivo MicSolar.ino,segue o link abaixo:
+O código funciona a partir de um cálculo da diferença básica entre a leitura dos sensores luminosos. Basicamente, é realizada a média dos sensores na parte superior, inferior, direita e esquerda da placa solar. Um dos servos rotaciona a placa horizontalmente de acordo com a diferença entre a leitura direita e esquerda. O outro servo rotaciona a placa verticalmente de acordo com a diferença entre a leitura superior e inferior. O código se encontra no arquivo MicSolar.ino,segue o link abaixo:
 
 [Código Utilizado](https://github.com/vitor-camargo/Mic-Solar/blob/master/MicSolar.ino)
 
 ##Protótipos##
 
-### 1
-O protótipo inicial fora feito de forma rudimentar, utilizando papelão como material de contrução para seu suporte. Havia limitações básicas como limite de rotação devido ao curto braço, fragilidade do material devido a sua composição, e saturação do sensor devido a falta de um filtro de intensidade luminoso.
+### Ícaro Mark I
+O protótipo inicial fora feito de forma rudimentar, utilizando papelão como material de construção para seu suporte. Havia limitações básicas como limite de rotação devido ao curto braço, fragilidade do material devido a sua composição, e saturação do sensor devido a falta de um filtro de intensidade luminoso.
 
-[Protótipo 1](https://drive.google.com/file/d/0BxQkCjucTpUicWVTVjd5LW5SdnM/view?usp=sharing)
+[Protótipo Inicial](https://drive.google.com/file/d/0BxQkCjucTpUicWVTVjd5LW5SdnM/view?usp=sharing)
 
-### 2
+### Ícaro Mark II
 O suporte fora refeito utilizando peças de polietileno, moldadas a partir de peças de utensílios domésticos comuns. Isto, resultou num braço maior e resistência maior, possibilitando um angulo de rotação maior (maior RANGE) e robustez do dispositivo. Porém, não havia filtro de intensidade luminoso e por isso, como visto no vídeo linkado abaixo, o teste fora feito na medição da diminuição de intensidade luminosa. Pois, a problemática da saturação dos sensores luminosos persistia.
 
 [Protótipo intermediário - Icaro](https://youtu.be/TJEUTpab-kw)
 
-### 3
-Houve a instalação de filtros luminosos a base de celulose (permissividade luminosa reduzida por artigos semelhantes ao papel) e, portanto, o dispositivo corretamente determinava uma diferença luminosa a partir do incremento luminoso no ambiente. Isto fora demonstrado no vídeo linkado abaixo:
+### Ícaro Mark III
+Houve a instalação de filtros luminosos a base de celulose (permissividade luminosa reduzida por artigos semelhantes ao papel) e, portanto, o dispositivo corretamente determinava uma diferença luminosa a partir do incremento luminoso no ambiente. Além da adição do filtro, fora construído caixas isoladoras de luminosidade lateral, para remover a infiltração de radiação advinda tanto lateralmente quanto da reflexão da própria placa. Isto fora demonstrado no vídeo linkado abaixo:
 
 [Protótipo final - Icaro ](https://youtu.be/q-xrUBAfass)
