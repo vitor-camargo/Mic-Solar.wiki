@@ -52,6 +52,10 @@ O circuito pode ser dividido em diversas partes para melhor compreensão.
 
 ##O código##
 
+    O código funciona a partir de um cálculo da diferença básica entre a leitura dos sensores luminosos. Basicamente, é realizada a média dos sensores na parte superior, inferior, direita e esquerda da placa solar. Um dos servos rotaciona a placa horizontalmente de acordo com a diferença entre a leitura direita e esquerda. O outro servo rotaciona a placa verticalmente de acordo com a diferença entre a leitura superior e inferior. A inteiridade do código se encontra no arquivo MicSolar.ino,segue o link abaixo:
+
+[Código Utilizado](https://github.com/vitor-camargo/Mic-Solar/blob/master/MicSolar.ino)
+
 ##Protótipos##
 
 ### 1
