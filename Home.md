@@ -17,6 +17,19 @@ O Mic-Solar foi criado como um projeto para os integrantes se familiarizarem com
 * Dois atuadores: dois servomotores.
 * Quatro sensores de luminosidade.
 
+![Sensor de Luminosidade](https://drive.google.com/file/d/0BxQkCjucTpUiaHNnRXhGbWdkOEE/view?usp=sharing)
+
+![Servomotor](https://drive.google.com/file/d/0BxQkCjucTpUieVZMbHBpck8zVkU/view?usp=sharing)
+
+![Placa Arduino](https://drive.google.com/file/d/0BxQkCjucTpUibFYweEdVbUJiNDQ/view?usp=sharing)
+
+![Placa suporte para pinos dos atuadores e sensores](https://drive.google.com/file/d/0BxQkCjucTpUicENiSGJDd09ORFU/view?usp=sharing)
+
+
+
+
+
+
 ##Como funciona##
 O processo começa com a leitura de luminosidade pelos sensores. Estes são montados com divisórias entre si, de forma que, quando não estiverem alinhados com a direção de incidência da luz solar, suas leituras serão diferentes. O arduino então, lê os valores medidos e os processa, tendo como indicação a direção para onde os motores devem girar. Com isso, um comando é enviado aos motores acoplados, à placa solar e aos próprios sensores, para girarem de acordo com o processamento. Novos valores de luminosidade são lidos e processados e o processo se repete continuamente, de forma que a placa e os sensores sempre estejam alinhados com a direção da luz solar.
 
@@ -36,6 +49,7 @@ O circuito pode ser dividido em diversas partes para melhor compreensão.
 ##Protótipos##
 
 ### 1
+
 
 ### 2
 
