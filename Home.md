@@ -18,8 +18,6 @@ O Mic-Solar foi criado como um projeto para os integrantes se familiarizarem com
 
 [Placa arduino](https://drive.google.com/file/d/0BxQkCjucTpUibFYweEdVbUJiNDQ/view?usp=sharing)
 
-![Placa Arduino](https://lh4.googleusercontent.com/eeFjo8n0n9UGjPgmd6KmBZA6xTNPKNgSJmlsI3i_9jom-l-oxUbTYdNG7ekIVTTF)
-
 [Placa suporte para pinos dos atuadores e sensores](https://drive.google.com/file/d/0BxQkCjucTpUicENiSGJDd09ORFU/view?usp=sharing)
 
 * Dois atuadores: dois servomotores.
