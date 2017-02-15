@@ -42,6 +42,9 @@ O circuito pode ser dividido em diversas partes para melhor compreensão.
 
     Os sensores usados consistem num resistor variável e um circuito que manda um sinal ao arduino crescente com a intensidade luminosa. O sensor é muito sensível a baixas luminosidades e satura com um nível relativamente baixo de luz, sendo necessário diminuir a quantidade de luz que incide sobre ele para que o ajuste mais preciso sob a luz do sol seja possível. Além disso, a leitura não cresce linearmente com a intensidade. Cada sensor utilizado retornou leituras diferentes sob a mesma luminosidade. Utilizou-se a intensidade de luz do laboratório como referência para ajustar a leitura dos sensores, de forma que as leituras fossem as mais similares possíveis. Devido à não linearidade das leituras com a intensidade, porém, o ajuste não é ideal.
 
+Segue um link para o esquemático do circuito, e do dispositivo como um todo:
+[Esquemático](Esquemático : http://www.schematics.com/project/micsolar-47252/)
+
 ##O código##
 O código funciona a partir de um cálculo da diferença básica entre a leitura dos sensores luminosos. Basicamente, é realizada a média dos sensores na parte superior, inferior, direita e esquerda da placa solar. Um dos servos rotaciona a placa horizontalmente de acordo com a diferença entre a leitura direita e esquerda. O outro servo rotaciona a placa verticalmente de acordo com a diferença entre a leitura superior e inferior. O código se encontra no arquivo MicSolar.ino,segue o link abaixo:
 
