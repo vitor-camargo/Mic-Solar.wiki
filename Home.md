@@ -28,14 +28,6 @@ O Mic-Solar foi criado como um projeto para os integrantes se familiarizarem com
 
 [Sensor de Luminosidade](https://drive.google.com/file/d/0BxQkCjucTpUicENiSGJDd09ORFU/view?usp=sharing)
 
-
-
-
-
-
-
-
-
 ##Como funciona##
 O processo começa com a leitura de luminosidade pelos sensores. Estes são montados com divisórias entre si, de forma que, quando não estiverem alinhados com a direção de incidência da luz solar, suas leituras serão diferentes. O arduino então, lê os valores medidos e os processa, tendo como indicação a direção para onde os motores devem girar. Com isso, um comando é enviado aos motores acoplados, à placa solar e aos próprios sensores, para girarem de acordo com o processamento. Novos valores de luminosidade são lidos e processados e o processo se repete continuamente, de forma que a placa e os sensores sempre estejam alinhados com a direção da luz solar.
 
@@ -58,13 +50,16 @@ O código funciona a partir de um cálculo da diferença básica entre a leitura
 ##Protótipos##
 
 ### 1
+O protótipo inicial fora feito de forma rudimentar, utilizando papelão como material de contrução para seu suporte. Havia limitações básicas como limite de rotação devido ao curto braço, fragilidade do material devido a sua composição, e saturação do sensor devido a falta de um filtro de intensidade luminoso.
 
 [Protótipo 1](https://drive.google.com/file/d/0BxQkCjucTpUicWVTVjd5LW5SdnM/view?usp=sharing)
 
 ### 2
+O suporte fora refeito utilizando peças de polietileno, moldadas a partir de peças de utensílios domésticos comuns. Isto, resultou num braço maior e resistência maior, possibilitando um angulo de rotação maior (maior RANGE) e robustez do dispositivo. Porém, não havia filtro de intensidade luminoso e por isso, como visto no vídeo linkado abaixo, o teste fora feito na medição da diminuição de intensidade luminosa. Pois, a problemática da saturação dos sensores luminosos persistia.
 
 [Protótipo intermediário - Icaro](https://youtu.be/TJEUTpab-kw)
 
 ### 3
+Houve a instalação de filtros luminosos a base de celulose (permissividade luminosa reduzida por artigos semelhantes ao papel) e, portanto, o dispositivo corretamente determinava uma diferença luminosa a partir do incremento luminoso no ambiente. Isto fora demonstrado no vídeo linkado abaixo:
 
 [Protótipo final - Icaro ](https://youtu.be/q-xrUBAfass)
